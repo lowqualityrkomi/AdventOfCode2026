@@ -14,5 +14,8 @@
   &lt;TestAncestor&gt;&#xD;
     &lt;TestId&gt;xUnit::A8EACADB-F713-4D7C-A51D-D20BAFDBE973::net9.0::Test.DayOneTest.DayOneExample_Test&lt;/TestId&gt;&#xD;
     &lt;TestId&gt;xUnit::A8EACADB-F713-4D7C-A51D-D20BAFDBE973::net9.0::Test.DayOneTest.DayOneExamplePartTwo_Test&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::A8EACADB-F713-4D7C-A51D-D20BAFDBE973::net9.0::Test.DayTwoTest.DayTwoExample_Test&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::A8EACADB-F713-4D7C-A51D-D20BAFDBE973::net9.0::Test.DayTwoTest.DayTwoPartTwoExample_Test&lt;/TestId&gt;&#xD;
+    &lt;TestId&gt;xUnit::A8EACADB-F713-4D7C-A51D-D20BAFDBE973::net9.0::Test.DayTwoTest&lt;/TestId&gt;&#xD;
   &lt;/TestAncestor&gt;&#xD;
 &lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
