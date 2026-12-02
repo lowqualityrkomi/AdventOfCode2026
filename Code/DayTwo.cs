@@ -1,6 +1,4 @@
-﻿using Microsoft.VisualBasic.CompilerServices;
-
-namespace Code;
+﻿namespace Code;
 
 public class DayTwo
 {
