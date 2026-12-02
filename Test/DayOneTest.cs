@@ -4,7 +4,7 @@ namespace Test;
 
 public class DayOneTest
 {
-    [Fact]
+    [Test]
     public void DayOneExample_Test()
     {
         var adventOfCode = new DayOne();
@@ -13,10 +13,10 @@ public class DayOneTest
 
         var result = adventOfCode.PartOne(input);
         
-        Assert.Equal(expected: 186276, result);
+        Assert.That(result, Is.EqualTo(186276));
     }
     
-    [Fact]
+    [Test]
     public void DayOneExamplePartTwo_Test()
     {
         var adventOfCode = new DayOne();
@@ -25,6 +25,6 @@ public class DayOneTest
 
         var result = adventOfCode.PartTwo(input);
         
-        Assert.Equal(expected: 193050, result);
+        Assert.That(result, Is.EqualTo(193050));
     }
 }

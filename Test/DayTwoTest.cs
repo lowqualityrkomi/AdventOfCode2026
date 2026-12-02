@@ -4,31 +4,29 @@ namespace Test;
 
 public class DayTwoTest
 {
-    [Theory]
-    [InlineData("obbvb", 16)]
-    [InlineData("roygbv", 11)]
-    [InlineData("vbgyor", 30)]
-    [InlineData("vvvvvv", 35)]
+    [TestCase("obbvb", 16)]
+    [TestCase("roygbv", 11)]
+    [TestCase("vbgyor", 30)]
+    [TestCase("vvvvvv", 35)]
     public void DayTwoExample_Test(string input, int expected)
     {
         var adventOfCode = new DayTwo();
 
         var result = adventOfCode.PartOne(input);
         
-        Assert.Equal(expected, result);
+        Assert.That(result, Is.EqualTo(expected));
     }
     
-    [Theory]
-    [InlineData("rybryb", 32)]
-    [InlineData("vrvbvg", 33)]
-    [InlineData("groovyyoyo", 55)]
-    [InlineData("roygbvroygbvroygbv", 103)]
+    [TestCase("rybryb", 32)]
+    [TestCase("vrvbvg", 33)]
+    [TestCase("groovyyoyo", 55)]
+    [TestCase("roygbvroygbvroygbv", 103)]
     public void DayTwoPartTwoExample_Test(string input, int expected)
     {
         var adventOfCode = new DayTwo();
 
         var result = adventOfCode.PartTwo(input);
 
-        Assert.Equal(expected, result);
+        Assert.That(result, Is.EqualTo(expected));
     }
 }
